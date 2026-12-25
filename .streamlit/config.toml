@@ -1,0 +1,15 @@
+[server]
+headless = true
+enableStaticServing = true
+maxMessageSize = 200
+maxUploadSize = 100
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2b50f5"
+backgroundColor = "#f7f4eb"
+secondaryBackgroundColor = "#fffdf8"
+textColor = "#151515"

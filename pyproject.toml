@@ -1,0 +1,16 @@
+[project]
+name = "satellitelens-streamlit"
+version = "1.2.0"
+description = "SatelliteLens Streamlit trial with existing custom frontend and Keras inference"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "streamlit==1.69.0",
+    "Flask>=3.0,<4",
+    "tensorflow-cpu==2.22.0; platform_system == 'Linux'",
+    "tensorflow==2.22.0; platform_system != 'Linux'",
+    "Pillow>=10,<13",
+    "numpy>=1.26",
+]
+
+[tool.pdm]
+distribution = false

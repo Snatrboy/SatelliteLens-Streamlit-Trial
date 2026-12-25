@@ -1,0 +1,58 @@
+[
+  {
+    "id": "0",
+    "name": "train_20247.jpg",
+    "asset": "cloudy-1.jpg",
+    "cls": 0,
+    "src": "/static/samples/cloudy-1.jpg"
+  },
+  {
+    "id": "1",
+    "name": "train_32802.jpg",
+    "asset": "cloudy-2.jpg",
+    "cls": 0,
+    "src": "/static/samples/cloudy-2.jpg"
+  },
+  {
+    "id": "2",
+    "name": "desert(346).jpg",
+    "asset": "desert-3.jpg",
+    "cls": 1,
+    "src": "/static/samples/desert-3.jpg"
+  },
+  {
+    "id": "3",
+    "name": "desert(675).jpg",
+    "asset": "desert-4.jpg",
+    "cls": 1,
+    "src": "/static/samples/desert-4.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Forest_2607.jpg",
+    "asset": "green_area-5.jpg",
+    "cls": 2,
+    "src": "/static/samples/green_area-5.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Forest_549.jpg",
+    "asset": "green_area-6.jpg",
+    "cls": 2,
+    "src": "/static/samples/green_area-6.jpg"
+  },
+  {
+    "id": "6",
+    "name": "SeaLake_2040.jpg",
+    "asset": "water-7.jpg",
+    "cls": 3,
+    "src": "/static/samples/water-7.jpg"
+  },
+  {
+    "id": "7",
+    "name": "SeaLake_418.jpg",
+    "asset": "water-8.jpg",
+    "cls": 3,
+    "src": "/static/samples/water-8.jpg"
+  }
+]

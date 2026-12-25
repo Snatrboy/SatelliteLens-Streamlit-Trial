@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+models/*.keras
+models/model_metadata.json
+*.log
+.pdm-python
+.pdm-build/
+.pdm.toml
+.streamlit/secrets.toml
+*.zip
