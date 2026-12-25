@@ -1,0 +1,48 @@
+{
+  "class_names": [
+    "cloudy",
+    "desert",
+    "green_area",
+    "water"
+  ],
+  "display_names": [
+    "Cloudy",
+    "Desert",
+    "Green Area",
+    "Water"
+  ],
+  "source_size": 64,
+  "input_size": 160,
+  "source_resize": "Pillow Lanczos after EXIF transpose and RGB conversion",
+  "model_resize": "tf.image.resize bilinear antialias=True",
+  "model_input": "preprocessed float32",
+  "mobilenet": "[-1,1]",
+  "resnet": "BGR ImageNet mean subtraction",
+  "efficientnet": "raw RGB 0–255 (internal preprocessing)",
+  "models": {
+    "MobileNetV2": {
+      "file": "MobileNetV2.keras",
+      "stage": "finetune",
+      "sha256": "eafcbc5983f5c9f23184dc36e186282ff2e03b2406041bc361af3241d0c9ec94",
+      "size_mb": 9.639515,
+      "reload_verified": true
+    },
+    "EfficientNetB0": {
+      "file": "EfficientNetB0.keras",
+      "stage": "finetune",
+      "sha256": "b227b2a25da0a6bd90744e1365833b54ab3ea1912b02006985f7eb4b383984f1",
+      "size_mb": 17.061248,
+      "reload_verified": true
+    },
+    "ResNet50": {
+      "file": "ResNet50.keras",
+      "stage": "finetune",
+      "sha256": "86593fc05fac625449fc2da440937b2f6b977cb0fe14987cba99579a1f35c78d",
+      "size_mb": 95.040348,
+      "reload_verified": true
+    }
+  },
+  "run_id": "6d27eefb03d71058",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1"
+}
